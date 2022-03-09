@@ -183,7 +183,7 @@ The current intensity scale is displayed on the right.
      -  control
      - Opens a user dialog to switch or adjust the intensity map color scale.
 
-        .. figure:: https://raw.githubusercontent.com/sfadschm/Raman-Live-Tool-Set/develop/docs/img/edit-color.png
+       .. figure:: https://raw.githubusercontent.com/sfadschm/Raman-Live-Tool-Set/develop/docs/img/edit-color.png
           :width: 7cm
           :align: center
           :alt: Raman *Live* Tool Set Edit Color Dialog
