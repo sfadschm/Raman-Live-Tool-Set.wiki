@@ -13,9 +13,7 @@ Large parts of this project are derived from the famous *Raman Tool Set* library
 
 The original software can be found at `SourceForge <http://ramantoolset.sourceforge.net>`_.
 
-.. contents::
-   :depth: 2
-
+ 
 .. raw:: pdf
 
     PageBreak docsPage
@@ -44,15 +42,11 @@ Main
      - **Description**
 
    * - :literal:`\  Exit \ `
-     - .. rst-class:: table-center
-
-       control
+     -  control
      - Stops the execution of the VI and closes the VI window if invoked via the executable.
 
    * - :literal:`\  File \ `
-     - .. rst-class:: table-center
-
-       control
+     -  control
      - Select a source file for importing spectral mapping data or just *drag&drop* a file into the control.
 
        A green LED indicator on the left side of the control is activated as long as source data are being read.
@@ -73,9 +67,7 @@ Current Spectrum
      - **Description**
 
    * - :literal:`\  Limit? \ `
-     - .. rst-class:: table-center
-
-       control
+     -  control
      - Defines a cut-off intensity to which all spectra are limited. Defaults to *0*.
 
        This is useful to eleminate the influence of cosmic rays or other interfering signals on the display of the spectra and the intensity map.
@@ -83,9 +75,7 @@ Current Spectrum
        The control does not account for the value of the :literal:`\  Noise? \ ` control.
 
    * - :literal:`\  Noise? \ `
-     - .. rst-class:: table-center
-
-       control
+     -  control
      - Defines the static noise level to subtract from all spectra. Defaults to *0*.
 
        This is useful for increasing contrast of small and especially narrow signals in the intensity map.
@@ -93,17 +83,13 @@ Current Spectrum
        When importing data from a file, this value will automatically be set to the median value of all intensities.
 
    * - :literal:`\  Remote? \ `
-     - .. rst-class:: table-center
-
-       indicator
+     -  indicator
      - Indicates whether the *Toolset* is run as a standalone application (*off*) or fed live data from a remote application (*on*).
 
        See also `Live Data <#live-data>`_.
 
    * - :literal:`\  Cursors \ `
-     - .. rst-class:: table-center
-
-       indicator
+     -  indicator
      - Displays the position(s) of the data cursor(s) in the current spectrum.
 
        The number of cursors depends on the `Evaluation Method <#evaluation-methods>`_.
@@ -124,9 +110,7 @@ Spectrum
      - **Description**
 
    * - :literal:`\  X \ ` / :literal:`\  Y \ `
-     - .. rst-class:: table-center
-
-       control
+     -  control
      - Allows navigating to specific coordinates of the intensity map and displays the respective spectrum.
 
        The coordinates are displayed as the rounded values used in buiding the inensity map (see `Data Import <#data-import>`_) .
@@ -145,17 +129,13 @@ Map Function
      - **Description**
 
    * - :literal:`\  Method \ `
-     - .. rst-class:: table-center
-
-       control
+     -  control
      - Dropdown control to select the spectral analysis method to build the intensity map from the spectra.
 
        See `Evaluation Methods <#evaluation-methods>`_ for details on the individual methods.
 
    * - :literal:`\  Run \ `
-     - .. rst-class:: table-center
-
-       control
+     -  control
      - Rebuilds the intensity map with the selected :literal:`\  Method \ `.
 
        During :literal:`\  Remote \ ` operation, the map is automatically updated with each new datapoint.
@@ -178,9 +158,7 @@ The current intensity scale is displayed on the right.
      - **Description**
 
    * - :literal:`\  Save Data \ `
-     - .. rst-class:: table-center
-
-       control
+     -  control
      - Stores the current intensity map as a tab-separated file to the hard drive.
 
        Interpolated values will not be exported.
@@ -188,29 +166,21 @@ The current intensity scale is displayed on the right.
        The file path can be chosen by a user dialog and defaults to a subdirectory *Map* at the source file.
 
    * - :literal:`\  Use Keyboard? \ `
-     - .. rst-class:: table-center
-
-       control
+     -  control
      - Enables navigating the map via the keyboard array keys.
 
    * - :literal:`\  Interpolate? \ `
-     - .. rst-class:: table-center
-
-       control
+     -  control
      - Enables linear interpolation of the intensity map. The level of interpolation is curently hard-coded at a value of *3*, i.e. 
 
        This setting will not affect data saved via the :literal:`\  Save Data \ ` button.
 
    * - :literal:`\  Flip Color \ `
-     - .. rst-class:: table-center
-
-       control
+     -  control
      - Inverts the intensity color scale of the map.
 
    * - :literal:`\  Edit Color \ `
-     - .. rst-class:: table-center
-
-       control
+     -  control
      - Opens a user dialog to switch or adjust the intensity map color scale.
 
        .. rst-class:: figure-tight
@@ -221,9 +191,7 @@ The current intensity scale is displayed on the right.
           :alt: Raman *Live* Tool Set Edit Color Dialog
 
    * - :literal:`\  Cursors \ `
-     - .. rst-class:: table-center
-
-       indicator
+     -  indicator
      - Displays the current position of the cross-hair cursor in the intensity map.
 
 Data Source
@@ -310,33 +278,23 @@ The following methods are available:
      - **Description**
 
    * - :literal:`\  Total \ `
-     - .. rst-class:: table-center
-
-       0
+     -  0
      - Calculates the total sum of all datapoints in the spectrum. 
 
    * - :literal:`\  Peak \ `
-     - .. rst-class:: table-center
-
-       2
+     -  2
      - Determines the absolute peak intensity value between the cursors.
 
    * - :literal:`\  Area \ `
-     - .. rst-class:: table-center
-
-       2
+     -  2
      - Calculates the sum of all datapoints between the cursors.
 
    * - :literal:`\  Value \ `
-     - .. rst-class:: table-center
-
-       1
+     -  1
      - Returns the intensity value of the datapoint at the current cursor position.
 
    * - :literal:`\  Ratio \ `
-     - .. rst-class:: table-center
-
-       2
+     -  2
      - Calculates the intensity ratio between the datapoints at the current cursor positions. 
 
 .. ######################### Definitions ######################### ..
