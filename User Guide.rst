@@ -23,7 +23,7 @@ Interface
 
 This section gives an overview about all available controls and indicators.
 
-.. figure:: ../img/frontend.png
+.. figure:: ../develop/docs/img/frontend.png
    :width: 12cm
    :align: center
    :alt: Raman *Live* Tool Set Frontend
@@ -185,7 +185,7 @@ The current intensity scale is displayed on the right.
 
        .. rst-class:: figure-tight
 
-       .. figure:: ../img/edit-color.png
+       .. figure:: ../develop/docs/img/edit-color.png
           :width: 7cm
           :align: center
           :alt: Raman *Live* Tool Set Edit Color Dialog
