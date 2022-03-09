@@ -35,27 +35,27 @@ This section gives an overview about all available controls and indicators.
 Main
 ----
 
- .. list-table::
-     :widths: 15 20 65
-     :header-rows: 1
+.. list-table::
+   :widths: 15 20 65
+   :header-rows: 1
 
-     * - **Element**
-       - **Type**
-       - **Description**
+   * - **Element**
+     - **Type**
+     - **Description**
 
-     * - :literal:`\  Exit \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Exit \ `
+     - .. rst-class:: table-center
 
-         control
-       - Stops the execution of the VI and closes the VI window if invoked via the executable.
+       control
+     - Stops the execution of the VI and closes the VI window if invoked via the executable.
 
-     * - :literal:`\  File \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  File \ `
+     - .. rst-class:: table-center
 
-         control
-       - Select a source file for importing spectral mapping data or just *drag&drop* a file into the control.
+       control
+     - Select a source file for importing spectral mapping data or just *drag&drop* a file into the control.
 
-         A green LED indicator on the left side of the control is activated as long as source data are being read.
+       A green LED indicator on the left side of the control is activated as long as source data are being read.
 
 .. raw:: pdf
 
@@ -64,49 +64,49 @@ Main
 Current Spectrum
 ----------------
 
- .. list-table::
-     :widths: 15 20 65
-     :header-rows: 1
+.. list-table::
+   :widths: 15 20 65
+   :header-rows: 1
 
-     * - **Element**
-       - **Type**
-       - **Description**
+   * - **Element**
+     - **Type**
+     - **Description**
 
-     * - :literal:`\  Limit? \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Limit? \ `
+     - .. rst-class:: table-center
 
-         control
-       - Defines a cut-off intensity to which all spectra are limited. Defaults to *0*.
+       control
+     - Defines a cut-off intensity to which all spectra are limited. Defaults to *0*.
 
-         This is useful to eleminate the influence of cosmic rays or other interfering signals on the display of the spectra and the intensity map.
+       This is useful to eleminate the influence of cosmic rays or other interfering signals on the display of the spectra and the intensity map.
 
-         The control does not account for the value of the :literal:`\  Noise? \ ` control.
+       The control does not account for the value of the :literal:`\  Noise? \ ` control.
 
-     * - :literal:`\  Noise? \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Noise? \ `
+     - .. rst-class:: table-center
 
-         control
-       - Defines the static noise level to subtract from all spectra. Defaults to *0*.
+       control
+     - Defines the static noise level to subtract from all spectra. Defaults to *0*.
 
-         This is useful for increasing contrast of small and especially narrow signals in the intensity map.
+       This is useful for increasing contrast of small and especially narrow signals in the intensity map.
 
-         When importing data from a file, this value will automatically be set to the median value of all intensities.
+       When importing data from a file, this value will automatically be set to the median value of all intensities.
 
-     * - :literal:`\  Remote? \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Remote? \ `
+     - .. rst-class:: table-center
 
-         indicator
-       - Indicates whether the *Toolset* is run as a standalone application (*off*) or fed live data from a remote application (*on*).
+       indicator
+     - Indicates whether the *Toolset* is run as a standalone application (*off*) or fed live data from a remote application (*on*).
 
-         See also `Live Data <#live-data>`_.
+       See also `Live Data <#live-data>`_.
 
-     * - :literal:`\  Cursors \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Cursors \ `
+     - .. rst-class:: table-center
 
-         indicator
-       - Displays the position(s) of the data cursor(s) in the current spectrum.
+       indicator
+     - Displays the position(s) of the data cursor(s) in the current spectrum.
 
-         The number of cursors depends on the `Evaluation Method <#evaluation-methods>`_.
+       The number of cursors depends on the `Evaluation Method <#evaluation-methods>`_.
 
 .. raw:: pdf
 
@@ -115,50 +115,50 @@ Current Spectrum
 Spectrum
 --------
 
- .. list-table::
-     :widths: 15 20 65
-     :header-rows: 1
+.. list-table::
+   :widths: 15 20 65
+   :header-rows: 1
 
-     * - **Element**
-       - **Type**
-       - **Description**
+   * - **Element**
+     - **Type**
+     - **Description**
 
-     * - :literal:`\  X \ ` / :literal:`\  Y \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  X \ ` / :literal:`\  Y \ `
+     - .. rst-class:: table-center
 
-         control
-       - Allows navigating to specific coordinates of the intensity map and displays the respective spectrum.
+       control
+     - Allows navigating to specific coordinates of the intensity map and displays the respective spectrum.
 
-         The coordinates are displayed as the rounded values used in buiding the inensity map (see `Data Import <#data-import>`_) .
+       The coordinates are displayed as the rounded values used in buiding the inensity map (see `Data Import <#data-import>`_) .
 
-         When navigating the map by mouse or keyboard, these controls will be updated accordingly.
+       When navigating the map by mouse or keyboard, these controls will be updated accordingly.
 
 Map Function
 ------------
 
- .. list-table::
-     :widths: 15 20 65
-     :header-rows: 1
+.. list-table::
+   :widths: 15 20 65
+   :header-rows: 1
 
-     * - **Element**
-       - **Type**
-       - **Description**
+   * - **Element**
+     - **Type**
+     - **Description**
 
-     * - :literal:`\  Method \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Method \ `
+     - .. rst-class:: table-center
 
-         control
-       - Dropdown control to select the spectral analysis method to build the intensity map from the spectra.
+       control
+     - Dropdown control to select the spectral analysis method to build the intensity map from the spectra.
 
-         See `Evaluation Methods <#evaluation-methods>`_ for details on the individual methods.
+       See `Evaluation Methods <#evaluation-methods>`_ for details on the individual methods.
 
-     * - :literal:`\  Run \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Run \ `
+     - .. rst-class:: table-center
 
-         control
-       - Rebuilds the intensity map with the selected :literal:`\  Method \ `.
+       control
+     - Rebuilds the intensity map with the selected :literal:`\  Method \ `.
 
-         During :literal:`\  Remote \ ` operation, the map is automatically updated with each new datapoint.
+       During :literal:`\  Remote \ ` operation, the map is automatically updated with each new datapoint.
 
 Map
 ---
@@ -169,62 +169,62 @@ Typical 2D-graph tools (like zooming) are displayed right above the map window.
 
 The current intensity scale is displayed on the right.
 
- .. list-table::
-     :widths: 25 20 55
-     :header-rows: 1
+.. list-table::
+   :widths: 25 20 55
+   :header-rows: 1
 
-     * - **Element**
-       - **Type**
-       - **Description**
+   * - **Element**
+     - **Type**
+     - **Description**
 
-     * - :literal:`\  Save Data \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Save Data \ `
+     - .. rst-class:: table-center
 
-         control
-       - Stores the current intensity map as a tab-separated file to the hard drive.
+       control
+     - Stores the current intensity map as a tab-separated file to the hard drive.
 
-         Interpolated values will not be exported.
+       Interpolated values will not be exported.
 
-         The file path can be chosen by a user dialog and defaults to a subdirectory *Map* at the source file.
+       The file path can be chosen by a user dialog and defaults to a subdirectory *Map* at the source file.
 
-     * - :literal:`\  Use Keyboard? \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Use Keyboard? \ `
+     - .. rst-class:: table-center
 
-         control
-       - Enables navigating the map via the keyboard array keys.
+       control
+     - Enables navigating the map via the keyboard array keys.
 
-     * - :literal:`\  Interpolate? \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Interpolate? \ `
+     - .. rst-class:: table-center
 
-         control
-       - Enables linear interpolation of the intensity map. The level of interpolation is curently hard-coded at a value of *3*, i.e. 
+       control
+     - Enables linear interpolation of the intensity map. The level of interpolation is curently hard-coded at a value of *3*, i.e. 
 
-         This setting will not affect data saved via the :literal:`\  Save Data \ ` button.
+       This setting will not affect data saved via the :literal:`\  Save Data \ ` button.
 
-     * - :literal:`\  Flip Color \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Flip Color \ `
+     - .. rst-class:: table-center
 
-         control
-       - Inverts the intensity color scale of the map.
+       control
+     - Inverts the intensity color scale of the map.
 
-     * - :literal:`\  Edit Color \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Edit Color \ `
+     - .. rst-class:: table-center
 
-         control
-       - Opens a user dialog to switch or adjust the intensity map color scale.
+       control
+     - Opens a user dialog to switch or adjust the intensity map color scale.
 
-         .. rst-class:: figure-tight
+       .. rst-class:: figure-tight
 
-         .. figure:: ../img/edit-color.png
-            :width: 7cm
-            :align: center
-            :alt: Raman *Live* Tool Set Edit Color Dialog
+       .. figure:: ../img/edit-color.png
+          :width: 7cm
+          :align: center
+          :alt: Raman *Live* Tool Set Edit Color Dialog
 
-     * - :literal:`\  Cursors \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Cursors \ `
+     - .. rst-class:: table-center
 
-         indicator
-       - Displays the current position of the cross-hair cursor in the intensity map.
+       indicator
+     - Displays the current position of the cross-hair cursor in the intensity map.
 
 Data Source
 ===========
@@ -267,23 +267,23 @@ The live monitoring can only be used as a sub-VI or sub-panel, the executable do
 
 To achieve this functionality, the VI connector has three connectable terminals:
 
- .. list-table::
-     :widths: 20 80
-     :header-rows: 1
+.. list-table::
+   :widths: 20 80
+   :header-rows: 1
 
-     * - **Terminal**
-       - **Description**
+   * - **Terminal**
+     - **Description**
 
-     * - :literal:`\  Remote? \ `
-       - When the *Toolset* ist used to monitor live data, this connector must be set to *true* during the invokation of the VI.
+   * - :literal:`\  Remote? \ `
+     - When the *Toolset* ist used to monitor live data, this connector must be set to *true* during the invokation of the VI.
 
-     * - :literal:`\  Exit \ `
-       - Connected to the :literal:`\  Exit \ ` control to allow closing the *Toolset* from a parent VI.
+   * - :literal:`\  Exit \ `
+     - Connected to the :literal:`\  Exit \ ` control to allow closing the *Toolset* from a parent VI.
 
-     * - :literal:`\  Live Data \ `
-       - Connected to a hidden 2D array control with datatype *double*.
+   * - :literal:`\  Live Data \ `
+     - Connected to a hidden 2D array control with datatype *double*.
 
-         The expected data format follows the structure described in `Files <#files>`_.
+       The expected data format follows the structure described in `Files <#files>`_.
 
 The values of the :literal:`\  Live Data \ ` and :literal:`\  Exit \ ` connectors are polled for changes every 100ms and trigger a recalculation of the intensity map if the input data have changed.
 
@@ -301,43 +301,43 @@ The boundaries for the evaluation methods can be adjusted by moving the cursors 
 
 The following methods are available:
 
- .. list-table::
-     :widths: 15 15 70
-     :header-rows: 1
+.. list-table::
+   :widths: 15 15 70
+   :header-rows: 1
 
-     * - **Method**
-       - **Cursors**
-       - **Description**
+   * - **Method**
+     - **Cursors**
+     - **Description**
 
-     * - :literal:`\  Total \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Total \ `
+     - .. rst-class:: table-center
 
-         0
-       - Calculates the total sum of all datapoints in the spectrum. 
+       0
+     - Calculates the total sum of all datapoints in the spectrum. 
 
-     * - :literal:`\  Peak \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Peak \ `
+     - .. rst-class:: table-center
 
-         2
-       - Determines the absolute peak intensity value between the cursors.
+       2
+     - Determines the absolute peak intensity value between the cursors.
 
-     * - :literal:`\  Area \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Area \ `
+     - .. rst-class:: table-center
 
-         2
-       - Calculates the sum of all datapoints between the cursors.
+       2
+     - Calculates the sum of all datapoints between the cursors.
 
-     * - :literal:`\  Value \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Value \ `
+     - .. rst-class:: table-center
 
-         1
-       - Returns the intensity value of the datapoint at the current cursor position.
+       1
+     - Returns the intensity value of the datapoint at the current cursor position.
 
-     * - :literal:`\  Ratio \ `
-       - .. rst-class:: table-center
+   * - :literal:`\  Ratio \ `
+     - .. rst-class:: table-center
 
-         2
-       - Calculates the intensity ratio between the datapoints at the current cursor positions. 
+       2
+     - Calculates the intensity ratio between the datapoints at the current cursor positions. 
 
 .. ######################### Definitions ######################### ..
 
